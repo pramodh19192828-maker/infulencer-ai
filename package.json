@@ -1,1 +1,13 @@
-{"type": "module"}
+{
+  "name": "@releasebrain/calculator-demo",
+  "version": "1.1.0",
+  "description": "ReleaseBrain Original Calculator Demonstration Project - Baseline v1.0 and Candidate v1.1 with Intentional Regression Fixture",
+  "main": "src/calculator.ts",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.5",
+    "typescript": "^5.7.3"
+  }
+}
